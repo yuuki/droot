@@ -62,13 +62,13 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
           # Build from scratch: a cache written by another workflow must not
           # be able to alter the release binaries.
           cache: false
-      - uses: anchore/sbom-action/download-syft@v0.24.3
+      - uses: anchore/sbom-action/download-syft@v0.24.4
         with:
           syft-version: v1.56.0
       - name: Release notes
