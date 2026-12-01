@@ -33,7 +33,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
       - uses: golangci/golangci-lint-action@v9.3.0
@@ -60,7 +60,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: ${{ matrix.go }}
       - name: Unit tests
@@ -81,7 +81,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
       # The seed corpora (f.Add and testdata/fuzz) also run with the unit
@@ -106,7 +106,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
       # As root, so that the tests that mount file systems count too.
@@ -154,7 +154,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
       - run: make build
@@ -182,7 +182,7 @@ jobs:
           persist-credentials: false
       # The Go version releases are built with: vulnerabilities fixed in the
       # standard library are reported until it includes the fix.
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
       - name: govulncheck
@@ -197,7 +197,7 @@ jobs:
         with:
           persist-credentials: false
       # For actionlint, which make runs with go run.
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
       # actionlint (syntax, expressions, shellcheck of the run steps) and
@@ -222,12 +222,12 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: stable
           # Like the release job: the assets do not depend on a cache.
           cache: false
-      - uses: anchore/sbom-action/download-syft@v0.24.3
+      - uses: anchore/sbom-action/download-syft@v0.24.4
         with:
           syft-version: v1.56.0
       - uses: goreleaser/goreleaser-action@v7.3.0
