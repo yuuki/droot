@@ -1,9 +1,9 @@
 {
   "repository": "yuuki/droot/complexity",
   "ref": "refs/heads/master",
-  "commit": "def1dc6850ced954c7cb2878110a0c38f9751f4c",
+  "commit": "8ebacc7d3d8904622b0dba862251aea062c9bb5e",
   "base_ref": "refs/heads/master",
-  "timestamp": "2026-11-19T12:42:42.354776168Z",
+  "timestamp": "2026-12-01T23:47:21.65453649Z",
   "custom_metrics": [
     {
       "key": "code_complexity",
