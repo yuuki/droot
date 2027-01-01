@@ -8,7 +8,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'actions/upload-artifact@v7.0.2'
         - 'anchore/sbom-action@v0.24.4'
-        - 'golangci/golangci-lint-action@v9.3.0'
+        - 'golangci/golangci-lint-action@v10.0.0'
         - 'goreleaser/goreleaser-action@v7.3.0'
     '.github/workflows/complexity.yml':
         - 'actions/checkout@v7.0.1'
@@ -23,7 +23,7 @@ workflows:
     '.github/workflows/security.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
-        - 'github/codeql-action@v4.39.5'
+        - 'github/codeql-action@v4.39.7'
 dependencies:
     'actions/attest@v4.2.2':
         ref: 'v4.2.2'
@@ -60,14 +60,14 @@ dependencies:
         commit: 'sha1-dfcb83b97731532d72be422cbc51ee64adb6fd56'
         owner_id: 16208487
         repo_id: 399925381
-    'github/codeql-action@v4.39.5':
-        ref: 'v4.39.5'
-        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
+    'github/codeql-action@v4.39.7':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
-    'golangci/golangci-lint-action@v9.3.0':
-        ref: 'v9.3.0'
-        commit: 'sha1-ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a'
+    'golangci/golangci-lint-action@v10.0.0':
+        ref: 'v10.0.0'
+        commit: 'sha1-7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6'
         owner_id: 35628013
         repo_id: 232539879
     'goreleaser/goreleaser-action@v7.3.0':

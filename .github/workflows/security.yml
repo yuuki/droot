@@ -45,10 +45,10 @@ jobs:
           go-version: stable
           # The extractor builds the code itself: nothing to gain from a cache.
           cache: false
-      - uses: github/codeql-action/init@v4.39.5
+      - uses: github/codeql-action/init@v4.39.7
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
-      - uses: github/codeql-action/analyze@v4.39.5
+      - uses: github/codeql-action/analyze@v4.39.7
         with:
           category: /language:${{ matrix.language }}
